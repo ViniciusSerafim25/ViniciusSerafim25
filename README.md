@@ -56,3 +56,7 @@ Também uso ASP.NET Core, SignalR, Entity Framework Core, Dapper, GitHub Actions
     </td>
   </tr>
 </table>
+
+## Minha atividade
+
+<img src="imagens/cometa.svg" width="100%" alt="Minhas contribuições no último ano. Um cometa roxo acende os dias com atividade.">

@@ -1,0 +1,25 @@
+name: Atualizar o cometa
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 6h17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cometa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node cometa/gerar.mjs
+      - name: Salvar se mudou
+        run: |
+          git add imagens/cometa.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza o cometa de contribuições"
+          git push
