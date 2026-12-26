@@ -9,9 +9,11 @@
 
 Oi, eu sou o **Vinicius**. 👋
 
-Faço sistemas web completos, **da tela ao banco de dados**. Passei dois anos no DETRAN-PE, trabalhando em sistemas de atendimento ao cidadão. Hoje desenvolvo projetos próprios e para clientes, da primeira linha até a publicação.
+Sou desenvolvedor Full Stack, com experiência prática no desenvolvimento e manutenção de sistemas web. Durante dois anos no DETRAN-PE, trabalhei com aplicações que envolvem interfaces, APIs e banco de dados, participando da evolução de sistemas utilizados no atendimento ao cidadão.
 
-Gosto da parte que quase ninguém vê: dois pedidos no mesmo segundo, a sessão esquecida em outro aparelho, o backup que precisa funcionar.
+Além da experiência profissional, desenvolvo projetos próprios e para clientes, acompanhando diferentes etapas do desenvolvimento, desde a implementação até a publicação e manutenção das aplicações.
+
+Gosto de construir soluções pensando não apenas nas funcionalidades, mas também na confiabilidade do sistema: integridade dos dados, controle de sessões, operações simultâneas e estratégias de backup. Afinal, um sistema precisa funcionar bem não só no cenário ideal, mas também no uso real.
 
 **Estou aberto a vagas de desenvolvedor Full Stack e projetos freelance.**
 
